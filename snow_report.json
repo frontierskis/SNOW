@@ -1,60 +1,60 @@
 {
-  "lastUpdated": "2026-12-11 16:41:40 UTC",
+  "lastUpdated": "2026-12-12 15:44:05 UTC",
   "resorts": [
     {
       "name": "Fernie Alpine Resort",
-      "temp": "-5.3\u00b0C",
-      "snow24h": "2.2 cm",
-      "snowMulti": "8.3 cm",
-      "snowValue": 2.2
+      "temp": "-5.2\u00b0C",
+      "snow24h": "2.7 cm",
+      "snowMulti": "7.8 cm",
+      "snowValue": 2.7
     },
     {
       "name": "Lake Louise",
-      "temp": "-12.1\u00b0C",
-      "snow24h": "0.8 cm",
-      "snowMulti": "3.1 cm",
-      "snowValue": 0.8
+      "temp": "-11.5\u00b0C",
+      "snow24h": "1.5 cm",
+      "snowMulti": "4.8 cm",
+      "snowValue": 1.5
     },
     {
-      "name": "Banff Sunshine",
-      "temp": "-13.5\u00b0C",
-      "snow24h": "0 cm",
-      "snowMulti": "0.6 cm",
-      "snowValue": 0.0
+      "name": "Kicking Horse Mountain Resort",
+      "temp": "-10.2\u00b0C",
+      "snow24h": "1.3 cm",
+      "snowMulti": "2.8 cm",
+      "snowValue": 1.3
     },
     {
       "name": "Mt. Norquay",
-      "temp": "-11.8\u00b0C",
-      "snow24h": "0 cm",
-      "snowMulti": "0.7 cm",
-      "snowValue": 0.0
+      "temp": "-7.8\u00b0C",
+      "snow24h": "0.4 cm",
+      "snowMulti": "2.2 cm",
+      "snowValue": 0.4
+    },
+    {
+      "name": "Banff Sunshine",
+      "temp": "-13.3\u00b0C",
+      "snow24h": "0.2 cm",
+      "snowMulti": "2.2 cm",
+      "snowValue": 0.2
+    },
+    {
+      "name": "Panorama Mountain Resort",
+      "temp": "-8.0\u00b0C",
+      "snow24h": "0.2 cm",
+      "snowMulti": "1.3 cm",
+      "snowValue": 0.2
     },
     {
       "name": "Castle Mountain",
-      "temp": "-7.7\u00b0C",
+      "temp": "-6.2\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "2.3 cm",
+      "snowMulti": "2.7 cm",
       "snowValue": 0.0
     },
     {
       "name": "Kimberley Alpine Resort",
-      "temp": "-4.5\u00b0C",
+      "temp": "-5.9\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "1.8 cm",
-      "snowValue": 0.0
-    },
-    {
-      "name": "Kicking Horse Mountain Resort",
-      "temp": "-9.8\u00b0C",
-      "snow24h": "0 cm",
-      "snowMulti": "3.1 cm",
-      "snowValue": 0.0
-    },
-    {
-      "name": "Panorama Mountain Resort",
-      "temp": "-8.7\u00b0C",
-      "snow24h": "0 cm",
-      "snowMulti": "2.1 cm",
+      "snowMulti": "1.3 cm",
       "snowValue": 0.0
     }
   ]
