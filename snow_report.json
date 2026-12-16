@@ -1,61 +1,61 @@
 {
-  "lastUpdated": "2026-12-15 20:31:20 UTC",
+  "lastUpdated": "2026-12-16 12:37:27 UTC",
   "resorts": [
     {
       "name": "Kimberley Alpine Resort",
-      "temp": "-7.9\u00b0C",
-      "snow24h": "12.2 cm",
-      "snowMulti": "23.9 cm",
-      "snowValue": 12.2
-    },
-    {
-      "name": "Castle Mountain",
-      "temp": "-15.7\u00b0C",
-      "snow24h": "10.1 cm",
-      "snowMulti": "34.3 cm",
-      "snowValue": 10.1
-    },
-    {
-      "name": "Panorama Mountain Resort",
-      "temp": "-10.0\u00b0C",
-      "snow24h": "4.4 cm",
-      "snowMulti": "11.4 cm",
-      "snowValue": 4.4
-    },
-    {
-      "name": "Mt. Norquay",
-      "temp": "-18.7\u00b0C",
-      "snow24h": "4 cm",
-      "snowMulti": "11.1 cm",
-      "snowValue": 4.0
-    },
-    {
-      "name": "Fernie Alpine Resort",
-      "temp": "-13.2\u00b0C",
-      "snow24h": "3.6 cm",
-      "snowMulti": "23.5 cm",
-      "snowValue": 3.6
-    },
-    {
-      "name": "Kicking Horse Mountain Resort",
-      "temp": "-17.1\u00b0C",
-      "snow24h": "3.5 cm",
-      "snowMulti": "9.6 cm",
-      "snowValue": 3.5
+      "temp": "-17.9\u00b0C",
+      "snow24h": "0.6 cm",
+      "snowMulti": "25.4 cm",
+      "snowValue": 0.6
     },
     {
       "name": "Banff Sunshine",
-      "temp": "-20.8\u00b0C",
-      "snow24h": "2.2 cm",
-      "snowMulti": "11.1 cm",
-      "snowValue": 2.2
+      "temp": "-26.4\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "11 cm",
+      "snowValue": 0.0
     },
     {
       "name": "Lake Louise",
-      "temp": "-19.7\u00b0C",
-      "snow24h": "0.9 cm",
-      "snowMulti": "9.5 cm",
-      "snowValue": 0.9
+      "temp": "-24.8\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "9.3 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Mt. Norquay",
+      "temp": "-24.7\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "9 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Castle Mountain",
+      "temp": "-20.5\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "32.1 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Fernie Alpine Resort",
+      "temp": "-18.8\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "24.2 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Kicking Horse Mountain Resort",
+      "temp": "-22.4\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "6.9 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Panorama Mountain Resort",
+      "temp": "-19.6\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "9.9 cm",
+      "snowValue": 0.0
     }
   ]
 }
