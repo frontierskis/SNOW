@@ -1,60 +1,60 @@
 {
-  "lastUpdated": "2026-12-16 12:37:27 UTC",
+  "lastUpdated": "2026-12-17 07:28:13 UTC",
   "resorts": [
     {
-      "name": "Kimberley Alpine Resort",
-      "temp": "-17.9\u00b0C",
-      "snow24h": "0.6 cm",
-      "snowMulti": "25.4 cm",
-      "snowValue": 0.6
-    },
-    {
       "name": "Banff Sunshine",
-      "temp": "-26.4\u00b0C",
+      "temp": "-21.7\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "11 cm",
+      "snowMulti": "15.1 cm",
       "snowValue": 0.0
     },
     {
       "name": "Lake Louise",
-      "temp": "-24.8\u00b0C",
+      "temp": "-21.7\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "9.3 cm",
+      "snowMulti": "7 cm",
       "snowValue": 0.0
     },
     {
       "name": "Mt. Norquay",
-      "temp": "-24.7\u00b0C",
+      "temp": "-19.0\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "9 cm",
+      "snowMulti": "10.7 cm",
       "snowValue": 0.0
     },
     {
       "name": "Castle Mountain",
-      "temp": "-20.5\u00b0C",
+      "temp": "-18.6\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "32.1 cm",
+      "snowMulti": "26.4 cm",
       "snowValue": 0.0
     },
     {
       "name": "Fernie Alpine Resort",
       "temp": "-18.8\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "24.2 cm",
+      "snowMulti": "12.9 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Kimberley Alpine Resort",
+      "temp": "-15.8\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "8.7 cm",
       "snowValue": 0.0
     },
     {
       "name": "Kicking Horse Mountain Resort",
-      "temp": "-22.4\u00b0C",
+      "temp": "-19.2\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "6.9 cm",
+      "snowMulti": "8.8 cm",
       "snowValue": 0.0
     },
     {
       "name": "Panorama Mountain Resort",
-      "temp": "-19.6\u00b0C",
+      "temp": "-17.9\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "9.9 cm",
+      "snowMulti": "3.8 cm",
       "snowValue": 0.0
     }
   ]
