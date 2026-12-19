@@ -1,60 +1,60 @@
 {
-  "lastUpdated": "2026-12-18 06:51:38 UTC",
+  "lastUpdated": "2026-12-19 06:35:42 UTC",
   "resorts": [
     {
       "name": "Fernie Alpine Resort",
-      "temp": "-12.4\u00b0C",
-      "snow24h": "0.1 cm",
-      "snowMulti": "13 cm",
-      "snowValue": 0.1
-    },
-    {
-      "name": "Banff Sunshine",
-      "temp": "-16.6\u00b0C",
-      "snow24h": "0 cm",
-      "snowMulti": "11.3 cm",
-      "snowValue": 0.0
+      "temp": "-5.2\u00b0C",
+      "snow24h": "2 cm",
+      "snowMulti": "16.7 cm",
+      "snowValue": 2.0
     },
     {
       "name": "Lake Louise",
-      "temp": "-16.4\u00b0C",
+      "temp": "-12.4\u00b0C",
+      "snow24h": "0.2 cm",
+      "snowMulti": "1.6 cm",
+      "snowValue": 0.2
+    },
+    {
+      "name": "Banff Sunshine",
+      "temp": "-13.4\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "0.7 cm",
+      "snowMulti": "7 cm",
       "snowValue": 0.0
     },
     {
       "name": "Mt. Norquay",
-      "temp": "-15.4\u00b0C",
+      "temp": "-13.6\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "8.5 cm",
+      "snowMulti": "7.8 cm",
       "snowValue": 0.0
     },
     {
       "name": "Castle Mountain",
-      "temp": "-13.1\u00b0C",
+      "temp": "-6.2\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "38.3 cm",
+      "snowMulti": "25.5 cm",
       "snowValue": 0.0
     },
     {
       "name": "Kimberley Alpine Resort",
-      "temp": "-11.0\u00b0C",
+      "temp": "-6.8\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "6.9 cm",
+      "snowMulti": "12.8 cm",
       "snowValue": 0.0
     },
     {
       "name": "Kicking Horse Mountain Resort",
-      "temp": "-12.5\u00b0C",
+      "temp": "-10.7\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "7.6 cm",
+      "snowMulti": "5.5 cm",
       "snowValue": 0.0
     },
     {
       "name": "Panorama Mountain Resort",
-      "temp": "-12.3\u00b0C",
+      "temp": "-10.5\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "5.1 cm",
+      "snowMulti": "3.7 cm",
       "snowValue": 0.0
     }
   ]
