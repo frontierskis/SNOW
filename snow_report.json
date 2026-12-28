@@ -1,60 +1,60 @@
 {
-  "lastUpdated": "2026-12-27 07:28:08 UTC",
+  "lastUpdated": "2026-12-28 08:25:55 UTC",
   "resorts": [
     {
-      "name": "Kimberley Alpine Resort",
-      "temp": "-7.1\u00b0C",
-      "snow24h": "0.8 cm",
-      "snowMulti": "1.6 cm",
-      "snowValue": 0.8
-    },
-    {
-      "name": "Fernie Alpine Resort",
-      "temp": "-7.8\u00b0C",
-      "snow24h": "0.4 cm",
-      "snowMulti": "2.1 cm",
-      "snowValue": 0.4
+      "name": "Banff Sunshine",
+      "temp": "-13.4\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "2 cm",
+      "snowValue": 0.0
     },
     {
       "name": "Lake Louise",
-      "temp": "-16.1\u00b0C",
-      "snow24h": "0.2 cm",
-      "snowMulti": "1.3 cm",
-      "snowValue": 0.2
-    },
-    {
-      "name": "Banff Sunshine",
-      "temp": "-15.7\u00b0C",
+      "temp": "-15.1\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "0.4 cm",
+      "snowMulti": "3.6 cm",
       "snowValue": 0.0
     },
     {
       "name": "Mt. Norquay",
-      "temp": "-14.4\u00b0C",
+      "temp": "-10.5\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "0.1 cm",
+      "snowMulti": "0.8 cm",
       "snowValue": 0.0
     },
     {
       "name": "Castle Mountain",
-      "temp": "-6.0\u00b0C",
+      "temp": "-7.6\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "0.9 cm",
+      "snowMulti": "1.9 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Fernie Alpine Resort",
+      "temp": "-7.0\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "7.1 cm",
+      "snowValue": 0.0
+    },
+    {
+      "name": "Kimberley Alpine Resort",
+      "temp": "-7.9\u00b0C",
+      "snow24h": "0 cm",
+      "snowMulti": "5.9 cm",
       "snowValue": 0.0
     },
     {
       "name": "Kicking Horse Mountain Resort",
-      "temp": "-13.7\u00b0C",
+      "temp": "-12.6\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "1.4 cm",
+      "snowMulti": "2 cm",
       "snowValue": 0.0
     },
     {
       "name": "Panorama Mountain Resort",
-      "temp": "-10.9\u00b0C",
+      "temp": "-12.4\u00b0C",
       "snow24h": "0 cm",
-      "snowMulti": "1.6 cm",
+      "snowMulti": "2.4 cm",
       "snowValue": 0.0
     }
   ]
